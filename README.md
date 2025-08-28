@@ -27,7 +27,6 @@ WakeVision/
 │── wakevision.py        # Main script
 │── requirements.txt     # Dependencies
 │── README.md            # Documentation
-│── .gitignore           # Ignore cache/venv files (optional)
 ```
 
 ---
